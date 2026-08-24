@@ -1,0 +1,23 @@
+{
+  "skill_name": "hot100-helper",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "hot100 的两数之和怎么做？帮我看看解题思路和代码",
+      "expected_output": "找到并返回匹配的两数之和题目（Two Sum / 两数之和），包含解题思路（哈希表一次遍历）、复杂度分析（O(n)/O(n)）、ACM格式Python代码",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "hot100 的反转链表，我要 ACM 格式的代码",
+      "expected_output": "找到反转链表题目，包含ListNode类、build_linkList构造函数、Solution.reverseList方法、if __name__主程序块（从sys.stdin读取数组）",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "帮我查一下 hot100 里二叉树中序遍历的题，给解题思路和完整代码",
+      "expected_output": "找到二叉树的中序遍历题目，包含TreeNode类、buildTree构造函数（处理null）、Solution.inorderTraversal方法、if __name__主程序块",
+      "files": []
+    }
+  ]
+}
